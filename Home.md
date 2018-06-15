@@ -25,3 +25,7 @@ Unpin:
 Delete office 2016 shortcuts / folders
 
 Set homepage
+
+Install drivers
+  invoice
+  label
